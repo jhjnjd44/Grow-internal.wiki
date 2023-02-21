@@ -1,1 +1,1 @@
-https://us.download.nvidia.com/Windows/528.49/528.49-desktop-win10-win11-64bit-international-dch-whql.exe
+https://github.com/hyprwm/Hyprland/releases/download/v0.22.0beta/source-v0.22.0beta.tar.gz
