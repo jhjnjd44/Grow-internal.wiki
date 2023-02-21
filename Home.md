@@ -1,1 +1,1 @@
-https://dw39.uptodown.com/dwn/wUoaUpinDNAqcHwdR847zbZ_ApyvL2ncNn4YHEkZhDzh67u-gpV3iSr6N8oasPLlwREihIi7zHr3YLq8v4N2flkXMw1GEZUWncMQioC8Esj4IZ6fffUM_J3oO-ShmtHT/jIFeXuJ-znIvUNw9bu2UUmcOhogQK2S2i1tkGm6G0dYFDBvz9yjHU8x7-IzO3RgPQX51xFfwX39njhisH531f0vL2QhnMP_O94lMy-BaXd9tcCP6gHNkMv8uB7Kqy305/7T0y_KjhQUZUOhcQhbQMXUhlwaMz7wiAbFndfioazDVR5RvNKPGXEJmgIsj9VbBdemkPPRzyyu4_N6miqP3vrg==/warframe-32-2-5.msi
+https://us.download.nvidia.com/Windows/528.49/528.49-desktop-win10-win11-64bit-international-dch-whql.exe
