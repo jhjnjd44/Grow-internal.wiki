@@ -1,1 +1,1 @@
-http://www.cs.tohoku-gakuin.ac.jp/pub/BSD/GhostBSD/GhostBSD-22.01.12.iso
+https://download.za.ghostbsd.org/releases/amd64/22.06.18/GhostBSD-22.06.18.iso
