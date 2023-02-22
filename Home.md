@@ -1,1 +1,1 @@
-https://github.com/hyprwm/Hyprland/releases/download/v0.22.0beta/source-v0.22.0beta.tar.gz
+http://www.cs.tohoku-gakuin.ac.jp/pub/BSD/GhostBSD/GhostBSD-22.01.12.iso
