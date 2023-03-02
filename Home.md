@@ -1,1 +1,1 @@
-https://download.za.ghostbsd.org/releases/amd64/22.06.18/GhostBSD-22.06.18.iso
+https://uzsmart.ru/yangiliklar/offline_update_eav.zip
