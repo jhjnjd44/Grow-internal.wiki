@@ -1,1 +1,1 @@
-https://sto241.akamai-video-content.com/tysxf7idc276j6cdaawdzrqeokwxyv44gttiakicckgcfppqf7e3o6a5mqeq/yellowstone-season-5-episode-2-the-sting-of-wisdom1668475801.3.mp4
+https://vnuuebneghfncibvipvs.akamai-video-content.com/tysxfhsge676j6cdaaed7xkeeame2mxcwayspnec5g2dkrezdhcplfak4v4a/yellowstone-season-5-episode-3-tall-drink-of-water1669001101.0.mp4
