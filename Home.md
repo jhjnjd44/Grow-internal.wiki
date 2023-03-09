@@ -1,1 +1,1 @@
-https://uzsmart.ru/yangiliklar/offline_update_eav.zip
+https://sto241.akamai-video-content.com/tysxf7idc276j6cdaawdzrqeokwxyv44gttiakicckgcfppqf7e3o6a5mqeq/yellowstone-season-5-episode-2-the-sting-of-wisdom1668475801.3.mp4
