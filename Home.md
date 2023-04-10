@@ -1,1 +1,1 @@
-https://kernel.ubuntu.com/~kernel-ppa/mainline/v6.2/amd64/linux-modules-6.2.0-060200-generic_6.2.0-060200.202302191831_amd64.deb
+https://cdn.cypress.io/desktop/12.9.0/linux-x64/cypress.zip
