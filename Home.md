@@ -1,1 +1,1 @@
-https://ds-blobs-2.cdn.devapps.ru/28271297/TWRP-3.7.0+install+by-Pixel.zip\?s=00ade5ce616b8d6a64d11f0a00000000469b2ced302860c9dcd57a145590a11b
+https://4pda.to/forum/index.php?act=attach&id=28271297&dlsess=39a535b085403370dc5c440ae2d83732
