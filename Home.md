@@ -1,1 +1,1 @@
-https://cdn.cypress.io/desktop/12.9.0/linux-x64/cypress.zip
+https://ds-blobs-2.cdn.devapps.ru/28271297/TWRP-3.7.0+install+by-Pixel.zip?s=00ade5ce6883f9ce64d11da400000000522bffab1c334e698def1fba7bf524ad
