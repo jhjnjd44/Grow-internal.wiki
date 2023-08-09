@@ -1,1 +1,1 @@
-https://4pda.to/forum/index.php?act=attach&id=28271297&dlsess=39a535b085403370dc5c440ae2d83732
+https://aka.ms/vs/17/release/vc_redist.x64.exe
