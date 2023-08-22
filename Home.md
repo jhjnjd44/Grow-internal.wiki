@@ -1,1 +1,1 @@
-https://1-dontsharethislink.celsoazevedo.com/file/filesc/LMC8.4_R18F1.apk
+https://1-dontsharethislink.celsoazevedo.com/file/filesc/LMC8.4_R18F1.apk 
