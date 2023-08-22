@@ -1,1 +1,1 @@
-https://aka.ms/vs/17/release/vc_redist.x64.exe
+https://2-dontsharethislink.celsoazevedo.com/file/filesc/MGC_8.7.250_A11_V15a_snap.apk
