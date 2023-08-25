@@ -1,1 +1,1 @@
-https://1-dontsharethislink.celsoazevedo.com/file/filesc/MGC_8.7.250_A11_V15a_snap.apk
+https://oxygenos.oneplus.net/OnePlus3Oxygen_16_OTA_086_all_1911042118_997006918a894202.zip
