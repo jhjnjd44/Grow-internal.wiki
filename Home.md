@@ -1,1 +1,1 @@
-https://1-dontsharethislink.celsoazevedo.com/file/filesc/MGC_8.7.250_A11_V15a_snap.apk 
+https://1-dontsharethislink.celsoazevedo.com/file/filesc/MGC_8.7.250_A11_V15a_snap.apk
