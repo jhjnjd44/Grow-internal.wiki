@@ -1,1 +1,1 @@
-https://huggingface.co/nomic-ai/gpt4all-falcon-ggml/resolve/main/ggml-model-gpt4all-falcon-q4_0.bin 
+https://nodejs.org/dist/v18.17.1/node-v18.17.1-x64.msi
