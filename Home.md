@@ -1,1 +1,2 @@
-https://nodejs.org/dist/v18.17.1/node-v18.17.1-x64.msi
+https://1-dontsharethislink.celsoazevedo.com/file/filesc/MGC_8.1.101_A9_GV2b_snap.apk
+https://1-dontsharethislink.celsoazevedo.com/file/filesc/MGC_8.1.101_A9_GV2b_MGC.apk
