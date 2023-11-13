@@ -1,2 +1,1 @@
-https://oppozit.ru/download/book/Ural_Ekspluataciya_obslujivanie_remont_2008.pdf
-https://moto-sssr.ru/docs/remont-ural-dnepr.pdf
+https://static.romsgames.net/a202311118ic2fEb8xbs/output.bin?attach=Grand%2520Theft%2520Auto%2520-%2520San%2520Andreas%2520%28USA%29%2520%28v3.00%29.7z
