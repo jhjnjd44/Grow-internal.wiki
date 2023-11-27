@@ -1,1 +1,1 @@
-https://dl7.cdromance.com/download.php?file=Grand%20Theft%20Auto%20III%20%28USA%29.7z&id=83500&platform=ps2-iso&key=39613528139
+https://cd2.holoiso.ru.eu.org/HoloISO_5.0.1_stable-20230823_f3bbb0d973_release-1-x86_64.iso
