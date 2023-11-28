@@ -1,1 +1,1 @@
-https://cd2.holoiso.ru.eu.org/HoloISO_5.0.1_stable-20230823_f3bbb0d973_release-1-x86_64.iso 
+https://pipelinesghubeus4.actions.githubusercontent.com/GFrFyBTNs1MZDqUh9TDJ4AtuouRmpFn7zWmSQfEYRWQSjYjtUC/_apis/pipelines/1/runs/8/signedartifactscontent?artifactName=download.zip&urlExpires=2023-11-28T06%3A40%3A38.9421366Z&urlSigningMethod=HMACV2&urlSignature=eBUrUVTcasTnZ5EjzFBJbQfxBfpsiP1cXJvD1Kp1CRU%3D
